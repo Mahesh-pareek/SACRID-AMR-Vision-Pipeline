@@ -3,9 +3,9 @@
 - We optimised it for dark, narrow alleyways by adding robust QR enhancement pipelines and Homographic corrections based on the camera's and robot's orientation (input from a separate SLAM code). The code also includes smoke tests, detailed error logs and fail-safes, and a dedicated debugging mode for Human-Machine Interaction. It's compliant with the ROS2 framework.
 
 #### Contributors:
-**Mahesh Pareek** : Github Mahesh-pareek @ https://github.com/Mahesh-pareek <br>
+(Me) **Mahesh Pareek** : Github Mahesh-pareek @ https://github.com/Mahesh-pareek <br>
 **Preesha Agrawal** : Github Preesha07 @  https://github.com/Preesha07 <br>
-(Me) **Siddhant Agrawal** : Github Siddhant-135 @ https://github.com/Siddhant-135 <br>
+**Siddhant Agrawal** : Github Siddhant-135 @ https://github.com/Siddhant-135 <br>
 
 ### Project Structure
 - The code controls 2 servo motors, determining the theta and phi of the camera. It takes multiple images, selects the sharpest one, then projects the image into a head-on position while calculating its location in the global coordinate frame. Then it bounds each QR Code in a box, stores this annotated image, and sends off each QR-snapshot for rounds of processing and decoding. The gathered data is stored in Inventory.csv after removing duplicates by matching payload and location.
