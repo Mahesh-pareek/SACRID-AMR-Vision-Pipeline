@@ -1,4 +1,4 @@
-# SACRID AMR Vision Pipeline
+# SACRID Inventory Vision
 
 SACRID is an autonomous mobile robot for inventory scanning, built by an 11-person team at the Robotics Club, IIT Delhi. This repository contains the vision pipeline for reading QR labels in dark, narrow aisles and recording their payloads and locations. The robot's separate SLAM stack supplies pose data.
 
